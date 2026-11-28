@@ -4,15 +4,15 @@
 # Точки вывести в исходном порядке. Координаты хранить
 # в двух отдельных списках.
 
-n = int(input('Введите количество точек: '))
+n = int(input(" Введите количество точек: "))
 x = []
 y = []
 for i in range(n):
-    print('Точка', i + 1)
-    x.append(float(input('Введите x: ')))
-    y.append(float(input('Введите y: ')))
-print('Список абсцисс:', x)
-print('Список ординат:', y)
+    print(" Точка", i + 1)
+    x.append(float(input(" Введите x: ")))
+    y.append(float(input(" Введите y: ")))
+print(" Список абсцисс:", x)
+print(" Список ординат:", y)
 
 maximum = 0
 a = 0
@@ -24,6 +24,6 @@ for i in range(n - 1):
             maximum = r
             a = i
             b = j
-print('Первая точка:', x[a], y[a])
-print('Вторая точка:', x[b], y[b])
-print('Максимальное расстояние:', maximum)
+print(" Первая точка:", x[a], y[a])
+print(" Вторая точка:", x[b], y[b])
+print(" Максимальное расстояние:", maximum)

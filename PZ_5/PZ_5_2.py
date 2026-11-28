@@ -15,13 +15,13 @@ def rect_ps(x1, y1, x2, y2):
 
 try:
     for i in range(3):
-        print('Прямоугольник', i + 1)
-        x1 = float(input('Введите x1: '))
-        y1 = float(input('Введите y1: '))
-        x2 = float(input('Введите x2: '))
-        y2 = float(input('Введите y2: '))
+        print(" Прямоугольник", i + 1)
+        x1 = float(input(" Введите x1: "))
+        y1 = float(input(" Введите y1: "))
+        x2 = float(input(" Введите x2: "))
+        y2 = float(input(" Введите y2: "))
         p, s = rect_ps(x1, y1, x2, y2)
-        print('Периметр:', p)
-        print('Площадь:', s)
+        print(" Периметр:", p)
+        print(" Площадь:", s)
 except ValueError:
-    print('Введите числа.')
+    print(" Введите числа.")

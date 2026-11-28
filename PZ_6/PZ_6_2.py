@@ -4,15 +4,15 @@
 
 import random
 
-n = int(input('Введите размер списка: '))
+n = int(input(" Введите размер списка: "))
 a = []
 b = []
 for i in range(n):
     a.append(random.randint(0, 100))
-print('Исходный список:', a)
+print(" Исходный список:", a)
 
 for i in range(1, n, 2):
     b.append(a[i])
 for i in range(0, n, 2):
     b.append(a[i])
-print('Результирующий список:', b)
+print("Результирующий список:", b)

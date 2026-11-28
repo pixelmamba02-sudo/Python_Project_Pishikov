@@ -3,10 +3,10 @@
 # Проверить, может ли ладья перейти с одного поля на другое.
 
 try:
-    x1 = int(input('Введите x1: '))
-    y1 = int(input('Введите y1: '))
-    x2 = int(input('Введите x2: '))
-    y2 = int(input('Введите y2: '))
+    x1 = int(input(" Введите x1: "))
+    y1 = int(input(" Введите y1: "))
+    x2 = int(input(" Введите x2: "))
+    y2 = int(input(" Введите y2: "))
     print(x1 == x2 or y1 == y2)
 except ValueError:
-    print('Введите целые числа.')
+    print(" Введите целые числа.")
